@@ -1,0 +1,123 @@
+{
+  "features": [
+    {
+      "id": "ios",
+      "name": "ملفات آيفون",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/ios.7z",
+      "size": "0 MB"
+    },
+    {
+      "id": "android",
+      "name": "أدوات أندرويد",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/android.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "youtube",
+      "name": "يوتيوب",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/youtube.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "whatsapp",
+      "name": "واتساب",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/whatsapp.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "telegram",
+      "name": "تيليجرام",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/telegram.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "instagram",
+      "name": "انستقرام",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/instagram.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "tiktok",
+      "name": "تيك توك",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/tiktok.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "facebook",
+      "name": "فيسبوك",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/facebook.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "vpn",
+      "name": "VPN",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/vpn.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "dns",
+      "name": "DNS",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/dns.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "fonts",
+      "name": "خطوط",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/fonts.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "themes",
+      "name": "ثيمات",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/themes.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "wallpapers",
+      "name": "خلفيات",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/wallpapers.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "ringtones",
+      "name": "نغمات",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/ringtones.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "games",
+      "name": "ألعاب",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/games.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "training",
+      "name": "دورات تدريبية",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/training.zip",
+      "size": "0 MB"
+    },
+    {
+      "id": "pc",
+      "name": "أدوات كمبيوتر",
+      "version": "1.0.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/v1.0/pc.zip",
+      "size": "0 MB"
+    }
+  ]
+}
