@@ -9,6 +9,10 @@ on:
       filename:
         description: "اسم الملف (اختياري)"
         required: false
+      tag:
+        description: "اسم الإصدار"
+        required: false
+        default: "SaeqaMobile"
 
 permissions:
   contents: write
@@ -32,12 +36,14 @@ jobs:
           aria2c -x 16 -s 16 --max-tries=3 -o "$NAME" "$URL"
           ls -lh "$NAME"
 
-      - name: Create release and upload
+      - name: Upload to release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          TAG="v$(date +%Y%m%d-%H%M%S)"
-          gh release create "$TAG" "$NAME" \
-            --repo "${{ github.repository }}" \
-            --title "📦 $NAME" \
-            --notes "تم الرفع تلقائياً من رابط"
+          TAG="${{ inputs.tag }}"
+          gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1 || \
+          gh release create "$TAG" --repo "${{ github.repository }}" \
+            --title "ملفات الصاعقة" --notes "كل ملفات التطبيق"
+          gh release upload "$TAG" "$NAME" \
+            --repo "${{ github.repository }}" --clobber
+          echo "✅ https://github.com/${{ github.repository }}/releases/download/$TAG/$NAME"
