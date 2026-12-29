@@ -1,0 +1,43 @@
+name: Upload File From URL
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "رابط الملف"
+        required: true
+      filename:
+        description: "اسم الملف (اختياري)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download file
+        run: |
+          URL="${{ inputs.url }}"
+          NAME="${{ inputs.filename }}"
+          if [ -z "$NAME" ]; then
+            NAME=$(basename "$URL" | cut -d'?' -f1)
+          fi
+          NAME=$(echo "$NAME" | sed 's/[^a-zA-Z0-9._-]/_/g')
+          echo "NAME=$NAME" >> $GITHUB_ENV
+          curl -L --fail --retry 3 --max-time 900 \
+            -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0" \
+            -o "$NAME" "$URL" || \
+          aria2c -x 16 -s 16 --max-tries=3 -o "$NAME" "$URL"
+          ls -lh "$NAME"
+
+      - name: Create release and upload
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v$(date +%Y%m%d-%H%M%S)"
+          gh release create "$TAG" "$NAME" \
+            --repo "${{ github.repository }}" \
+            --title "📦 $NAME" \
+            --notes "تم الرفع تلقائياً من رابط"
