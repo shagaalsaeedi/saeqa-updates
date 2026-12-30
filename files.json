@@ -1,4 +1,17 @@
 {
   "version": 1,
-  "files": []
+  "files": [
+    {
+      "name": "DirtyFrag.apk",
+      "tag": "temp-root-v1.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/temp-root-v1.0/DirtyFrag.apk",
+      "sha256": "b4a059ace71de2fa65cc7f12b1c58d55fc23ab25e057ee4230ce779742abe450"
+    },
+    {
+      "name": "KernelSU.apk",
+      "tag": "temp-root-v1.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/temp-root-v1.0/KernelSU.apk",
+      "sha256": "c764fc7e653b0a3fd770a6f42e6363650b4aa1f5e1f09702f25ab18b087972f4"
+    }
+  ]
 }
