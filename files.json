@@ -12,6 +12,42 @@
       "tag": "temp-root-v1.0",
       "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/temp-root-v1.0/KernelSU.apk",
       "sha256": "c764fc7e653b0a3fd770a6f42e6363650b4aa1f5e1f09702f25ab18b087972f4"
+    },
+    {
+      "name": "android6.zip",
+      "tag": "arabic-v1.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/arabic-v1.0/android6.zip",
+      "sha256": ""
+    },
+    {
+      "name": "android7.zip",
+      "tag": "arabic-v1.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/arabic-v1.0/android7.zip",
+      "sha256": ""
+    },
+    {
+      "name": "android8.zip",
+      "tag": "arabic-v1.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/arabic-v1.0/android8.zip",
+      "sha256": ""
+    },
+    {
+      "name": "9-12.apk",
+      "tag": "arabic-v1.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/arabic-v1.0/9-12.apk",
+      "sha256": ""
+    },
+    {
+      "name": "ArabicNoThemeandroid13-14.apk",
+      "tag": "arabic-v1.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/arabic-v1.0/ArabicNoThemeandroid13-14.apk",
+      "sha256": ""
+    },
+    {
+      "name": "15.apk",
+      "tag": "arabic-v1.0",
+      "url": "https://github.com/shagaalsaeedi/saeqa-updates/releases/download/arabic-v1.0/15.apk",
+      "sha256": "277dd77566eebb60cda0cb68ea4abb0b93c3d683f3271299c7b2abce3bf7657c"
     }
   ]
 }
